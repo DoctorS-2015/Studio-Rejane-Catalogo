@@ -1,0 +1,4 @@
+allowBuilds:
+  sharp: true
+  '@next/swc-linux-x64-gnu': true
+  '@next/swc-linux-x64-musl': true

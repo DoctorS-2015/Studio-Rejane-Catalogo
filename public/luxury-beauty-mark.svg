@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Luxury Beauty monogram</title>
+  <desc id="desc">Monograma LB minimalista em marrom profundo e dourado discreto.</desc>
+  <rect width="512" height="512" rx="256" fill="#34251F"/>
+  <path d="M164 136v238h106" fill="none" stroke="#E8D9C5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M300 136v238c52 0 88-20 88-60s-28-57-88-57h45c38 0 62-19 62-57s-27-64-107-64Z" fill="none" stroke="#B89A70" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="226" fill="none" stroke="#B89A70" stroke-opacity=".55" stroke-width="3"/>
+</svg>
